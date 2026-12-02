@@ -1,0 +1,19 @@
+# Variables d'environnement et secrets
+.env
+facecams.json
+
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Dossiers et fichiers médias générés
+clips/
+sorties/
+*.mp4
+*.txt
+frame_temp.jpg
+hook_temp_*.txt
+.vs/
+Videomp4/
+!requirements.txt
