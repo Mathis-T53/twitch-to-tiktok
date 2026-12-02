@@ -27,4 +27,4 @@ Application desktop en Python permettant d'automatiser la création de vidéos v
 1. Cloner le dépôt :
    ```bash
    git clone [https://github.com/Mathis-T53/twitch-to-tiktok.git](https://github.com/Mathis-T53/twitch-to-tiktok.git)
-   cd twitch-to-tiktok-ai
+   cd twitch-to-tiktok
